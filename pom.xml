@@ -14,9 +14,9 @@
 
     <properties>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-        <maven.compiler.source>1.8</maven.compiler.source>
-        <maven.compiler.target>1.8</maven.compiler.target>
-        <jakartaee.api.version>8.0.0</jakartaee.api.version>
+        <maven.compiler.source>11</maven.compiler.source>
+        <maven.compiler.target>11</maven.compiler.target>
+        <jakartaee.api.version>10.0.0</jakartaee.api.version>
     </properties>
 
     <dependencies>
@@ -39,13 +39,13 @@
         </dependency>
         <dependency>
             <groupId>org.mybatis</groupId>
-            <artifactId>mybatis</artifactId>
-            <version>3.5.3</version>
+            <artifactId>mybatis-cdi</artifactId>
+            <version>2.1.0</version>
         </dependency>
         <dependency>
             <groupId>org.mybatis</groupId>
-            <artifactId>mybatis-cdi</artifactId>
-            <version>1.1.1</version>
+            <artifactId>mybatis</artifactId>
+            <version>3.5.13</version>
         </dependency>
     </dependencies>
 

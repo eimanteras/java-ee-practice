@@ -1,6 +1,6 @@
 package lt.vu.services;
 
-import javax.enterprise.context.ApplicationScoped;
+import jakarta.enterprise.context.ApplicationScoped;
 import java.io.Serializable;
 import java.util.Random;
 

@@ -3,10 +3,10 @@ package lt.vu.usecases;
 import lt.vu.interceptors.LoggedInvocation;
 import lt.vu.services.JerseyNumberGenerator;
 
-import javax.enterprise.context.SessionScoped;
-import javax.faces.context.FacesContext;
-import javax.inject.Inject;
-import javax.inject.Named;
+import jakarta.enterprise.context.SessionScoped;
+import jakarta.faces.context.FacesContext;
+import jakarta.inject.Inject;
+import jakarta.inject.Named;
 import java.io.Serializable;
 import java.util.Map;
 import java.util.concurrent.CompletableFuture;

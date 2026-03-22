@@ -5,10 +5,10 @@ import lombok.Setter;
 import lt.vu.persistence.TeamsDAO;
 import lt.vu.entities.Team;
 
-import javax.annotation.PostConstruct;
-import javax.enterprise.inject.Model;
-import javax.inject.Inject;
-import javax.transaction.Transactional;
+import jakarta.annotation.PostConstruct;
+import jakarta.enterprise.inject.Model;
+import jakarta.inject.Inject;
+import jakarta.transaction.Transactional;
 import java.util.List;
 
 @Model

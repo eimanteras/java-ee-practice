@@ -1,10 +1,10 @@
 package lt.vu.usecases;
 
-import javax.annotation.PostConstruct;
-import javax.enterprise.inject.Model;
-import javax.faces.context.FacesContext;
-import javax.inject.Inject;
-import javax.transaction.Transactional;
+import jakarta.annotation.PostConstruct;
+import jakarta.enterprise.inject.Model;
+import jakarta.faces.context.FacesContext;
+import jakarta.inject.Inject;
+import jakarta.transaction.Transactional;
 import java.io.Serializable;
 import java.util.Map;
 
